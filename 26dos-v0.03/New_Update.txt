@@ -1,0 +1,4 @@
+I made this "OS" into a full FAT12 "OS" and added a new programming language... C
+but still working on the REAL file system because it just prints out a premade string 
+
+December 18 2026 i made it work!!!!
